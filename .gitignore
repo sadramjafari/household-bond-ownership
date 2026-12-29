@@ -1,0 +1,6 @@
+# microdata stay with the Bank of Italy
+*.dta
+data/raw/
+data/new/
+logs/
+*.log
