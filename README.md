@@ -1,7 +1,8 @@
 # Who owns government bonds? Italian households, 2010-2022
 
 A Stata analysis of which Italian households hold government bonds, using the Bank of Italy's Survey
-on Household Income and Wealth (SHIW). Course project in Personal Finance, University of Padova.
+on Household Income and Wealth (SHIW). Course project in Personal Finance, University of Padova, by
+Sadra Mashhadijafari.
 
 ![Ownership by year, gender and income](figures/ownership_by_group.png)
 
